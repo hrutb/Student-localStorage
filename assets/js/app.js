@@ -153,7 +153,6 @@ let updateObj = {
 
      localArr[getindex]= updateObj ;
 
-
      let tr =document.getElementById(update).children; 
          tr[1].innerText= `${updateObj.fname} ${updateObj.lname} ` ;
          tr[2].innerText= updateObj.email;
